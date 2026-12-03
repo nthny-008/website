@@ -1,59 +1,637 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Anthony's Page</title>
-        <link rel="stylesheet" href="style.css">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bien's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2 class="logo">Bien.</h2>
 
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+        />
+        <label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-    </head>
-    <body>
+        <div class="nav-links">
+          <a href="#home">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#learning">LEARNING</a>
+          <a href="#projects">PROJECTS</a>
+          <a href="#contact">CONTACTS</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <!-- LEFT -->
+        <div class="hero-text">
+          <p class="welcome">Welcome</p>
 
-        <header>
-            
-            <nav>
-                <h4>HOME</h4>
-                <h4>ABOUT</h4>
-                <h4>LEARNING</h4>
-                <h4>PROJECTS</h4>
-                <h4>CONTACTS</h4>
-            </nav>
+          <h1 class="hero-heading">
+            Hello Everyone I'm
+            <span>Bien</span>
+          </h1>
+          <p class="description">
+           I'm passionate about technology, programming, 
+           and creating meaningful digital experiences. 
+           I enjoy building projects, exploring different programming languages, 
+           and challenging myself to learn something new every day.
+          </p>
 
-        <h1><i>Bien.</i></h1>
-            <br>
-            <br>
-            <h3>Welcome</h3>
+          <div class="social-links">
+            <a href="https://github.com/nthny-008" target="_blank">
+              <img src="images/github.png" alt="GitHub Icon" />
+            </a>
 
-            <ph220px style="background-color: red;" > I'm Bien, sdvsjkcscmkcwkwecmwmwrwccwhahahahaahahahahahahhahahacjdnjcnwcej</ph220px>
-            <br50px>
+            <a
+              href="https://www.facebook.com/anthonybien.borja.5"
+              target="_blank"
+            >
+              <img src="images/facebook.png" alt="Facebook Icon" />
+            </a>
 
-            <h1>Hello Everyone, I'm Bien</h1>
+          </div>
+          <!-- HOME PAGE HIGHLIGHTS -->
+        <div class="hero-highlights">
+          <!-- ACTION BUTTONS -->
+          <div class="hero-actions">
+            <a href="#projects" class="hero-btn primary-btn">
+              <span>&lt;/&gt;</span>
+              View My Projects
+              <span>→</span>
+            </a>
 
-            <video src="/vids/anime.mp4"
-            height="500px" autoplay muted loop
-            style="float: right; margin-right: 450px;"></video>
-            
+            <a href="#contact" class="hero-btn secondary-btn">
+              <span>✉</span>
+              Contact Me
+            </a>
+          </div>
 
-        </header>
+          <!-- QUICK STATS -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-icon"></span>
+              <div>
+                <h3>CS Student</h3>
+                <p>College Student</p>
+              </div>
+            </div>
 
+            <div class="stat-item">
+              <span class="stat-icon"></span>
+              <div>
+                <h3>3+</h3>
+                <p>Projects</p>
+              </div>
+            </div>
 
-        <main>
-            <br>
-            <br>
+            <div class="stat-item">
+              <span class="stat-icon">&lt;/&gt;</span>
+              <div>
+                <h3>6+</h3>
+                <p>Technologies</p>
+              </div>
+            </div>
+          </div>
 
-            <h1>About Me</h1>
-            <p>Hi, my name is Anthony Bien. 
-                I am currently second year pursuing the course of Bachelor of Science in Computer Science. 
-                I am from Gogon Centro, Virac, Catanduanes. 
-                I am still developing my skills, especially in HTML,
-        CSS, Java, Java Script, and C++.</p>
+          <!-- TECH STACK -->
+          <div class="hero-tech">
+            <h3 class="tech-heading">
+              <span></span>
+              Tech Stack I'm Learning
+            </h3>
 
+            <div class="hero-tech-grid">
+              <div class="hero-tech-item">
+                <img src="images/html.png" alt="HTML" />
+                <span>HTML</span>
+              </div>
 
-        </main>
+              <div class="hero-tech-item">
+                <img src="images/css.png" alt="CSS" />
+                <span>CSS</span>
+              </div>
 
-        <h1>Currently Learning</h1>
+              <div class="hero-tech-item">
+                <img src="images/java_script.png" alt="JavaScript" />
+                <span>JavaScript</span>
+              </div>
 
-        
+              <div class="hero-tech-item">
+                <img src="images/cpp.png" alt="C++" />
+                <span>C++</span>
+              </div>
 
-       
-    </body>
+              <div class="hero-tech-item">
+                <img src="images/java.png" alt="Java" />
+                <span>Java</span>
+              </div>
+
+              <div class="hero-tech-item">
+                <img src="images/python.svg" alt="Python" />
+                <span>Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-image">
+          <div class="image-box">
+            <video src="vids/anime.mp4" autoplay muted loop></video>
+          </div>
+        </div>
+      </section>
+
+      <!-- About ME -->
+
+      <section id="about" class="about-section">
+        <div class="about-container">
+          <!-- LEFT COLUMN  -->
+          <div class="about-left">
+            <div class="image-card">
+              <!-- Image -->
+              <img src="/images/bien.png" alt="Anthony Bien" />
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Content & Cards -->
+          <div class="about-right">
+            <h1 class="about-heading">About me</h1>
+
+            <p class="about-bio">
+              Hi! I'm Bien, a college student currently learning web development
+              and programming. I'm building my skills in HTML, CSS, C++, Java
+              and Java Script while working on small projects to improve my
+              understanding of coding. I'm interested in creating websites,
+              learning new technologies, and developing my problem-solving
+              skills. I'm still growing as a developer, but I enjoy exploring
+              new ideas and challenging myself with different projects. My goal
+              is to continue learning, gain more experience, and eventually
+              create useful and creative projects of my own.
+            </p>
+
+            <!-- Location Card -->
+            <div class="info-card">
+              <div class="card-icon">
+                <img src="images/location.svg" alt="Location Icon" />
+              </div>
+              <div class="card-text">
+                <h3>My Location</h3>
+                <p>Gogon Centro, Virac</p>
+              </div>
+            </div>
+
+            <br />
+
+            <!-- Phone Card -->
+            <div class="info-card">
+              <div class="card-icon">
+                <img src="images/phone.svg" alt="Phone Icon" />
+              </div>
+              <div class="card-text">
+                <h3>My Phone Number</h3>
+                <p>+639482866560</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- LEARNING / SKILLS SECTION -->
+    <section id="learning" class="learning-section">
+      <div class="learning-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="sub-title">// TECH STACK</span>
+          <h2 class="section-title">Learning & Technologies</h2>
+          <p class="section-desc">
+            Languages and core web development technologies I actively practice
+            and master in my Computer Science journey.
+          </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+          <!-- C++ Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon cpp-icon">
+                <img src="images/cpp.png" alt="C++" />
+              </div>
+              <span class="level-badge">Intermediate</span>
+            </div>
+            <h3>C++</h3>
+            <p>
+              Data Structures, Algorithms, Object-Oriented Programming (OOP),
+              and memory management.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>40%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Java Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon java-icon">
+                <img src="images/java.png" alt="Java" />
+              </div>
+              <span class="level-badge">Intermediate</span>
+            </div>
+            <h3>Java</h3>
+            <p>
+              Core Java, Swing GUI Development, OOP principles, and backend
+              application logic.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>40%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HTML Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon html-icon">
+                <img src="images/html.png" alt="HTML" />
+              </div>
+              <span class="level-badge">Intermediate</span>
+            </div>
+            <h3>HTML</h3>
+            <p>
+              Semantic markup, accessible web architecture, form building, and
+              SEO fundamentals.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>40%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon css-icon">
+                <img src="images/css.png" alt="CSS" />
+              </div>
+              <span class="level-badge">Intermediate</span>
+            </div>
+            <h3>CSS</h3>
+            <p>
+              Flexbox, CSS Grid layout systems, keyframe animations, media
+              queries, and dark UI themes.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>40%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+          <!-- JavaScript Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon java_script-icon">
+                <img src="images/java_script.png" alt="JavaScript" />
+              </div>
+              <span class="level-badge">Beginner</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>
+              DOM manipulation, ES6+ syntax, asynchronous programming, APIs, and
+              interactive UI logic.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>30%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 30%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Python Card -->
+          <div class="skill-card">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="tech-icon python-icon">
+                <img src="images/python.svg" alt="Python" />
+              </div>
+              <span class="level-badge">Beginner</span>
+            </div>
+            <h3>Python</h3>
+            <p>
+              Scripting, basic algorithms, problem solving, and foundational
+              programming logic.
+            </p>
+            <div class="progress-bar-container">
+              <div class="progress-label">
+                <span>Proficiency</span>
+                <span>30%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 30%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+      <div class="projects-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="sub-title">// PORTFOLIO</span>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-desc">
+            Practical applications and programming systems built during my
+            Computer Science studies.
+          </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Card 1: Personal Portfolio Website -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-content">
+              <div class="project-header">
+                <div class="project-icon">
+                  <img src="/images/globe.png" alt="Portfolio Icon" />
+                </div>
+                <span class="project-badge">Web Development</span>
+              </div>
+
+              <h3 class="project-title">Personal Portfolio Website</h3>
+
+              <p class="project-desc">
+                A personal website created to showcase my profile, learning
+                journey, and projects.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="tech-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Food Ordering System -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-content">
+              <div class="project-header">
+                <div class="project-icon">
+                  <img src="/images/burger.png" alt="Food System Icon" />
+                </div>
+                <span class="project-badge">Java Application</span>
+              </div>
+
+              <h3 class="project-title">Food Ordering System</h3>
+
+              <p class="project-desc">
+                A beginner Java project that uses object-oriented programming
+                concepts such as classes, objects, inheritance, and method
+                overriding.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="tech-tags">
+                <span class="tag">Java</span>
+                <span class="tag">OOP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Student Grade Analyzer -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-content">
+              <div class="project-header">
+                <div class="project-icon">
+                  <img src="/images/student.png" alt="Grade Analyzer Icon" />
+                </div>
+                <span class="project-badge">C++ Program</span>
+              </div>
+
+              <h3 class="project-title">Student Grade Analyzer</h3>
+
+              <p class="project-desc">
+                A C++ program that analyzes student grades by calculating the
+                average, highest, and lowest grades using arrays, loops, and
+                functions.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="tech-tags">
+                <span class="tag">C++</span>
+                <span class="tag">Arrays</span>
+                <span class="tag">Functions</span>
+                <span class="tag">Loops</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="sub-title">// GET IN TOUCH</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-desc">
+            Feel free to reach out for collaborations, project inquiries, or
+            just to say hello!
+          </p>
+        </div>
+
+        <!-- Contact Heading -->
+        <div class="contact-intro">
+          <h3 class="info-title">Let's Talk</h3>
+          <p class="info-desc">
+            I'm currently looking for new opportunities and open to discussing
+            practical projects or technical ideas.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Side: Contact Details & Social Links -->
+          <div class="contact-info">
+            <div class="info-cards">
+              <!-- Email Card -->
+              <div class="info-card">
+                <div class="info-icon">
+                  <img src="images/email.png" alt="Email Icon" />
+                </div>
+                <div class="info-text">
+                  <span class="info-label">Email</span>
+                  <a href="mailto:anthonybienborja@gmail.com" class="info-value"
+                    >anthonybienborja@gmail.com</a
+                  >
+                </div>
+              </div>
+
+              <!-- Location Card -->
+              <div class="info-card">
+                <div class="info-icon">
+                  <img src="images/location.svg" alt="Location Icon" />
+                </div>
+                <div class="info-text">
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Philippines</span>
+                </div>
+              </div>
+
+              <!-- GitHub Card -->
+              <a
+                href="https://github.com/nthny-008"
+                target="_blank"
+                class="info-card link-card"
+              >
+                <div class="info-icon">
+                  <img src="images/github.png" alt="GitHub Icon" />
+                </div>
+                <div class="info-text">
+                  <span class="info-label">GitHub</span>
+                  <span class="info-value"
+                    >View Profile
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square arrow-icon"
+                    ></i
+                  ></span>
+                </div>
+              </a>
+
+              <!-- Facebook Card -->
+              <a
+                href="https://www.facebook.com/anthonybien.borja.5"
+                target="_blank"
+                class="info-card link-card"
+              >
+                <div class="info-icon">
+                  <img src="images/facebook.png" alt="Facebook Icon" />
+                </div>
+                <div class="info-text">
+                  <span class="info-label">Facebook</span>
+                  <span class="info-value"
+                    >Connect
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square arrow-icon"
+                    ></i
+                  ></span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Side: Contact Form -->
+          <div class="contact-form-card">
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Full Name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your.email@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Project / Inquiry"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Type your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn">Send Message</button>
+              <p
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- EmailJS library must load before the contact-form JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="java_script.js"></script>
+  </body>
 </html>
